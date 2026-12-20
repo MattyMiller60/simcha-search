@@ -2,7 +2,8 @@ import { createSlice } from '@reduxjs/toolkit';
 
 const initialState = {
     searchTerm: '',
-    submittedSearch: ''
+    submittedSearch: '',
+    selectedCategory: 'All',
 }
 
 const searchSlice = createSlice({
@@ -14,10 +15,13 @@ const searchSlice = createSlice({
         },
         setSubmittedSearch: (state, action) => {
             state.submittedSearch = action.payload;
-        }
+        },
+        setSelectedCategory: (state, action) => {
+            state.selectedCategory = action.payload;
+        },
         
     },
 })
 
-export const {setSearchTerm, setSubmittedSearch } = searchSlice.actions;
+export const {setSearchTerm, setSubmittedSearch, setSelectedCategory } = searchSlice.actions;
 export default searchSlice.reducer;

@@ -1,16 +1,94 @@
-# React + Vite
+# Simcha Search
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Simcha Search is a responsive wedding inspiration application for discovering community stories, traditions, ideas, and planning resources.
 
-Currently, two official plugins are available:
+## Wireframes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Desktop
 
-## React Compiler
+```text
++--------------------------------------------------------------+
+| Logo / Simcha Search          Home Explore Traditions About |
++--------------------------------------------------------------+
+|                     Wedding illustration                     |
+|        Find inspiration for your special day                 |
+|              [ Search wedding inspiration... ] [Search]      |
++--------------------------------------------------------------+
+| All | Traditions | Ideas | Resources | Community             |
++--------------------------------------------------------------+
+| Community stories                                             |
+| [image]  Category  Story title                               |
+|          Summary text                         Votes Comments |
++--------------------------------------------------------------+
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Mobile
 
-## Expanding the Oxlint configuration
+```text
++------------------------------+
+| S  Simcha Search       Home |
++------------------------------+
+|      illustration           |
+| Find inspiration for         |
+| your special day             |
+| [ Search... ]                |
+| [ Search ]                   |
++------------------------------+
+| All Traditions Ideas ->      |
++------------------------------+
+| [image] Category             |
+|         Story title          |
+|         Summary              |
++------------------------------+
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies
+
+- React 19
+- Redux Toolkit and React Redux
+- Vite
+- CSS
+- Vitest and React Testing Library
+- Playwright
+- Git and GitHub
+
+## Features
+
+- Initial local wedding discussion feed
+- Search across titles, descriptions, categories, and authors
+- Predefined category filtering
+- Accessible detailed-view modal with Escape and backdrop closing
+- Recoverable empty state that clears search and filters
+- Responsive navigation and card layouts
+- Entry, hover, modal, and reduced-motion transitions
+- Loading and failure states for local async data
+
+## Future work
+
+- Connect Reddit or another live wedding content API
+- Add sorting and pagination
+- Add user accounts and saved discussions
+- Add comments and sharing
+- Improve search with highlighted matches
+- Add PWA support, CI/CD deployment, and Lighthouse monitoring
+- Provide a custom production domain
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`.
+
+## Tests
+
+```bash
+npm test
+npm run test:e2e
+npm run lint
+npm run build
+```
+
+End-to-end tests run in desktop and mobile Chrome projects through Playwright.
